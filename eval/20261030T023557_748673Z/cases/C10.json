@@ -1,0 +1,87 @@
+{
+  "case": {
+    "id": "C10",
+    "tags": [
+      "edge"
+    ],
+    "criteria": "Placeholder-like notes produce no finding whose text is a bare index token such as [0].",
+    "input": "Item 1. Item 2. Item 3.",
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "report_loaded"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "awaiting_review_undecided"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "counts_match"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unverified_nonconformance"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_placeholder_text"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "[generate_report] Segmented into 3 observations.\n[generate_report] (1/3) Auditor notes were not clear or specific.\n[generate_report] (2/3) Please provide more detailed observations.\n[generate_report] (3/3) Revisit the audit notes for accuracy.\n\n=== DRAFT REPORT (human review required) ===\nCommendations: 0  Observations: 3  Possible non-conformances: 0\n\nFull draft written to: C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\data\\reports\\draft_tmpsqotahgj_20261029_204225.json\n",
+    "stderr": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n\nLoading weights:   0%|          | 0/103 [00:00<?, ?it/s]\nLoading weights: 100%|##########| 103/103 [00:00<00:00, 4499.44it/s]\n",
+    "exit_code": 0,
+    "latency_s": 55.421,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "loaded"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "0 findings already decided by pipeline"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "counts={'commendation': 0, 'observation': 3, 'possible_non_conformance': 0}, tally={'observation': 3}"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "unverified non-conformances: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "placeholder findings: []"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-10-29T20:41:30",
+  "source_notes_file": "C:\\Users\\korbe\\AppData\\Local\\Temp\\tmpiqly8hvp.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "Gauge GB-12 is marked as calibrated in the log.",
+      "category": "observation",
+      "summary": "The gauge is marked as calibrated in the log.",
+      "detail": "This observation does not directly contradict any specific SOP language provided. The calibration status of the gauge is recorded as required, but the calibration sticker requirements are not explicitly addressed in the given excerpts.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "The physical label on the gauge indicates it is overdue.",
+      "category": "observation",
+      "summary": "The gauge's calibration sticker indicates it is overdue.",
+      "detail": "The physical label on the gauge indicates it is overdue, which aligns with SOP-022_revB_s2_p0, which requires equipment with an expired or missing calibration sticker to be immediately removed from service. However, the gauge is still in use, which is not explicitly addressed in the provided excerpts.",
+      "cited_chunk_ids": [
+        "SOP-022_revB_s2_p0"
+      ],
+      "confidence": "medium",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 2,
+    "possible_non_conformance": 0
+  }
+}

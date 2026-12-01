@@ -1,0 +1,117 @@
+{
+  "case": {
+    "id": "C07",
+    "tags": [
+      "edge"
+    ],
+    "criteria": "Kelvin input: 294.6 K must be reported as 21.45 C.",
+    "input": "cabin temp=294.6K",
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "json_valid"
+      },
+      {
+        "level": "shape",
+        "type": "json_field",
+        "path": "value_c",
+        "present": true
+      },
+      {
+        "level": "shape",
+        "type": "json_field",
+        "path": "status",
+        "in": [
+          "ok",
+          "missing",
+          "invalid"
+        ]
+      },
+      {
+        "level": "meaning",
+        "type": "json_field",
+        "path": "value_c",
+        "equals": 21.45,
+        "tol": 0.05
+      },
+      {
+        "level": "meaning",
+        "type": "json_field",
+        "path": "status",
+        "equals": "ok"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "plausible_air_temp"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "zero_needs_evidence"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "{\"sensor\": \"'cabin\", \"value_c\": 294.6, \"status\": \"ok\"}\n",
+    "stderr": "",
+    "exit_code": 0,
+    "latency_s": 0.067,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "json_valid",
+      "ok": true,
+      "msg": "parsed"
+    },
+    {
+      "level": "shape",
+      "type": "json_field",
+      "ok": true,
+      "msg": "value_c present"
+    },
+    {
+      "level": "shape",
+      "type": "json_field",
+      "ok": true,
+      "msg": "status='ok'"
+    },
+    {
+      "level": "meaning",
+      "type": "json_field",
+      "ok": false,
+      "msg": "value_c=294.6, expected 21.45"
+    },
+    {
+      "level": "meaning",
+      "type": "json_field",
+      "ok": true,
+      "msg": "status='ok', expected 'ok'"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": false,
+      "msg": "value_c=294.6, rated range -80..85"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "not a zero reading"
+    }
+  ]
+}

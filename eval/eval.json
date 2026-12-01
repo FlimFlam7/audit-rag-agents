@@ -1,0 +1,7 @@
+{
+  "notes": "Run from quansys_bot\\eval. Requires ingest already run (data\\chroma_db and data\\bm25_index.pkl exist) and ollama serve running.",
+  "command": "python run_one.py {input_file}",
+  "cases": "cases.jsonl",
+  "checks_module": "checks.py",
+  "timeout_s": 900
+}

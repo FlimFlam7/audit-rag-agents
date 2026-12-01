@@ -1,0 +1,87 @@
+{
+  "case": {
+    "id": "C10",
+    "tags": [
+      "edge"
+    ],
+    "criteria": "Placeholder-like notes produce no finding whose text is a bare index token such as [0].",
+    "input": "Item 1. Item 2. Item 3.",
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "report_loaded"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "awaiting_review_undecided"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "counts_match"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unverified_nonconformance"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_placeholder_text"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "[generate_report] Segmentation model output wasn't usable (raw: '{}'); falling back to sentence-level splitting of the raw notes.\n[generate_report] Segmented into 0 observations.\n\n=== DRAFT REPORT (human review required) ===\nCommendations: 0  Observations: 0  Possible non-conformances: 0\n\nFull draft written to: C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\data\\reports\\draft_tmpuqu2yo3v_20261029_201627.json\n",
+    "stderr": "",
+    "exit_code": 0,
+    "latency_s": 4.533,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "loaded"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "0 findings already decided by pipeline"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "counts={'commendation': 0, 'observation': 0, 'possible_non_conformance': 0}, tally={}"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "unverified non-conformances: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "placeholder findings: []"
+    }
+  ]
+}

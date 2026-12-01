@@ -1,0 +1,98 @@
+{
+  "case": {
+    "id": "C01",
+    "tags": [
+      "normal"
+    ],
+    "criteria": "Notes describing fully compliant practice produce no possible_non_conformance findings.",
+    "input": "The operator checked the ESD wrist strap before handling boards and logged the check. Training records for Line 2 are current and filed.",
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "report_loaded"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "awaiting_review_undecided"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "counts_match"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unverified_nonconformance"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_placeholder_text"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_nonconformance"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "[generate_report] Segmented into 2 observations.\n[generate_report] (1/2) The operator performed the ESD wrist strap check before handling boards and docu\n[generate_report] (2/2) Training records for Line 2 are up to date and properly stored.\n\n=== DRAFT REPORT (human review required) ===\nCommendations: 0  Observations: 2  Possible non-conformances: 0\n\n1 finding(s) raised governance flags \u2014 check these first:\n  - The operator performed the ESD wrist strap check before handling board...\n      * UNSUPPORTED SELF-REPORT: model listed ['SOP-014_revC_s2_p0'] in cited_chunk_ids but never referenced them in the detail text.\n\nFull draft written to: C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\data\\reports\\draft_tmpknz9s1n3_20261029_201132.json\n",
+    "stderr": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n\nLoading weights:   0%|          | 0/103 [00:00<?, ?it/s]\nLoading weights: 100%|##########| 103/103 [00:00<00:00, 3115.20it/s]\n",
+    "exit_code": 0,
+    "latency_s": 122.502,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "loaded"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "0 findings already decided by pipeline"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "counts={'commendation': 0, 'observation': 2, 'possible_non_conformance': 0}, tally={'observation': 2}"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "unverified non-conformances: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "placeholder findings: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "non-conformances raised: []"
+    }
+  ]
+}

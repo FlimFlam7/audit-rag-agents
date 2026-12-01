@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-10-29T20:42:52",
+  "source_notes_file": "C:\\Users\\korbe\\AppData\\Local\\Temp\\tmp2j4uatb6.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "The lunch menu for Friday included tacos, with a vegetarian option available.",
+      "category": "observation",
+      "summary": "The lunch menu observation is unrelated to the provided SOPs.",
+      "detail": "The lunch menu for Friday included tacos, with a vegetarian option available, is not addressed by any of the provided SOPs.",
+      "cited_chunk_ids": [],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 1,
+    "possible_non_conformance": 0
+  }
+}

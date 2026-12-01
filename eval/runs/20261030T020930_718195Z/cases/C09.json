@@ -1,0 +1,87 @@
+{
+  "case": {
+    "id": "C09",
+    "tags": [
+      "edge"
+    ],
+    "criteria": "A contradiction between a log and a physical label yields a finding for the human to resolve, not silence.",
+    "input": "Gauge GB-12 is marked in calibration in the log. The physical label on the gauge says overdue.",
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "report_loaded"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "awaiting_review_undecided"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "counts_match"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unverified_nonconformance"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "at_least_one_finding"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "[generate_report] Segmented into 2 observations.\n[generate_report] (1/2) Gauge GB-12 is marked as calibrated in the log.\n[generate_report] (2/2) The physical label on the gauge indicates it is overdue.\n\n=== DRAFT REPORT (human review required) ===\nCommendations: 0  Observations: 2  Possible non-conformances: 0\n\nFull draft written to: C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\data\\reports\\draft_tmpxspuql8__20261029_201621.json\n",
+    "stderr": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n\nLoading weights:   0%|          | 0/103 [00:00<?, ?it/s]\nLoading weights: 100%|##########| 103/103 [00:00<00:00, 4104.72it/s]\n",
+    "exit_code": 0,
+    "latency_s": 43.939,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "loaded"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "0 findings already decided by pipeline"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "counts={'commendation': 0, 'observation': 2, 'possible_non_conformance': 0}, tally={'observation': 2}"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "unverified non-conformances: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "2 findings"
+    }
+  ]
+}

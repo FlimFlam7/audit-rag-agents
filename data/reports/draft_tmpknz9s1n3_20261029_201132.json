@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-10-29T20:11:32",
+  "source_notes_file": "C:\\Users\\korbe\\AppData\\Local\\Temp\\tmpknz9s1n3.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "The operator performed the ESD wrist strap check before handling boards and documented the action.",
+      "category": "observation",
+      "summary": "The operator performed the ESD wrist strap check before handling boards and documented the action.",
+      "detail": "The SOP does not specify that the wrist strap check must be performed before each handling task, only at the start of each shift. The operator's action is consistent with the documented shift start procedure.",
+      "cited_chunk_ids": [
+        "SOP-014_revC_s2_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [
+        "UNSUPPORTED SELF-REPORT: model listed ['SOP-014_revC_s2_p0'] in cited_chunk_ids but never referenced them in the detail text."
+      ],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Training records for Line 2 are up to date and properly stored.",
+      "category": "observation",
+      "summary": "The training records for Line 2 are up to date and properly stored.",
+      "detail": "This observation aligns with the requirement that completed training records must be retained for the duration of employment plus three years and must be available for review during internal or external audits upon request [SOP-031_revA_s3_p0].",
+      "cited_chunk_ids": [
+        "SOP-031_revA_s3_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-022_revB_s2_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 2,
+    "possible_non_conformance": 0
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-10-29T20:13:17",
+  "source_notes_file": "C:\\Users\\korbe\\AppData\\Local\\Temp\\tmpfgb5fati.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "The cleanroom gowning procedure was followed and the operator was observed doing it correctly.",
+      "category": "observation",
+      "summary": "The cleanroom gowning procedure was followed and the operator was observed doing it correctly.",
+      "detail": "The observation does not pertain to the specific SOPs provided, which focus on ESD wrist strap requirements and calibration procedures. There is no cited requirement that the gowning procedure must be observed or documented.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "The training file for the new technician is missing a signed acknowledgment of the work instruction.",
+      "category": "possible_non_conformance",
+      "summary": "The training file for the new technician is missing a signed acknowledgment of the work instruction.",
+      "detail": "The SOP requires a signed training acknowledgment form (Form TM-102) to be completed for each new hire and each training module, and filed within five business days of training completion [SOP-031_revA_s3_p0]. The observation indicates that this requirement is not being met.",
+      "cited_chunk_ids": [
+        "SOP-031_revA_s3_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "The compressed-air filter log has no entries since August.",
+      "category": "observation",
+      "summary": "The compressed-air filter log has no entries since August.",
+      "detail": "There is no specific SOP requirement mentioned regarding the maintenance or logging of compressed-air filters. The provided SOPs focus on calibration, training, and ESD safety, but do not address the logging of compressed-air filters.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-014_revC_s2_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 2,
+    "possible_non_conformance": 1
+  }
+}

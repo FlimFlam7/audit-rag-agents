@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-10-29T20:13:52",
+  "source_notes_file": "C:\\Users\\korbe\\AppData\\Local\\Temp\\tmpgk860do4.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "Training record for new hire J. Smith is not in the training log.",
+      "category": "observation",
+      "summary": "The training record for new hire J. Smith is missing from the training log.",
+      "detail": "The training record for new hire J. Smith is not present in the employee's training record as required by SOP-031_revA_s0_p0 [SOP-031_revA_s0_p0].",
+      "cited_chunk_ids": [
+        "SOP-031_revA_s0_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 1,
+    "possible_non_conformance": 0
+  }
+}

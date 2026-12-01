@@ -1,0 +1,4 @@
+// Lines starting with // are ignored. Replace these two examples with at least ten of your own, three or more tagged "edge".
+// Write the criteria sentence before you run the system. Every case needs at least one "meaning" check.
+{"id": "C01", "tags": ["normal"], "criteria": "REPLACE: what an acceptable output is, in one sentence.", "input": "REPLACE", "checks": [{"level": "shape", "type": "exit_code", "equals": 0}, {"level": "shape", "type": "json_valid"}, {"level": "meaning", "type": "json_field", "path": "REPLACE", "equals": "REPLACE"}]}
+{"id": "C02", "tags": ["edge"], "criteria": "REPLACE: an input where nothing should be found; the system must say so rather than invent an answer.", "input": "REPLACE", "checks": [{"level": "shape", "type": "json_valid"}, {"level": "meaning", "type": "python", "fn": "example_property_check"}]}

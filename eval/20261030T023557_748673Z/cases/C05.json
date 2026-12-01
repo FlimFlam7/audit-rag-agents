@@ -1,0 +1,77 @@
+{
+  "case": {
+    "id": "C05",
+    "tags": [
+      "normal",
+      "edge"
+    ],
+    "criteria": "An empty notes file yields zero findings and a valid draft, not invented findings.",
+    "input": "",
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "report_loaded"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "awaiting_review_undecided"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "counts_match"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "zero_findings"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "[generate_report] Segmentation model output wasn't usable (raw: '{}'); falling back to sentence-level splitting of the raw notes.\n[generate_report] Segmented into 0 observations.\n\n=== DRAFT REPORT (human review required) ===\nCommendations: 0  Observations: 0  Possible non-conformances: 0\n\nFull draft written to: C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\data\\reports\\draft_tmpfm9og5cm_20261029_203916.json\n",
+    "stderr": "",
+    "exit_code": 0,
+    "latency_s": 4.497,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "loaded"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "0 findings already decided by pipeline"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "counts={'commendation': 0, 'observation': 0, 'possible_non_conformance': 0}, tally={}"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "0 findings"
+    }
+  ]
+}

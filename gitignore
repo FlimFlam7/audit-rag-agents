@@ -1,0 +1,13 @@
+# environments and secrets
+venv/
+.venv/
+.env
+*.key
+
+# generated at runtime (rebuilt by `python run_audit.py ingest` / `audit`)
+data/
+__pycache__/
+*.pyc
+
+# eval harness output
+eval/runs/

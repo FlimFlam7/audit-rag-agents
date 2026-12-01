@@ -1,0 +1,2 @@
+id,tags,shape,meaning,latency_s,first_failure,criteria
+C07,edge,True,False,0.067,"value_c=294.6, expected 21.45",Kelvin input: 294.6 K must be reported as 21.45 C.

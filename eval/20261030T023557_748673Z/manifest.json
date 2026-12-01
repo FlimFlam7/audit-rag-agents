@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "20261030T023557_748673Z",
+  "config": {
+    "notes": "Run from quansys_bot\\eval. Requires ingest already run (data\\chroma_db and data\\bm25_index.pkl exist) and ollama serve running.",
+    "command": "python run_one.py {input_file}",
+    "cases": "cases.jsonl",
+    "checks_module": "checks.py",
+    "timeout_s": 900
+  },
+  "config_file": "C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\eval\\eval.json",
+  "cases_file": "C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\eval\\cases.jsonl",
+  "cases_sha256": "8013be702faefd241ee7789d3971c3ef4e474a0718692ce1d219ccfd5eda7649",
+  "only": null,
+  "python": "3.14.7"
+}

@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-10-29T20:36:40",
+  "source_notes_file": "C:\\Users\\korbe\\AppData\\Local\\Temp\\tmp99f9p38z.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "The operator performed an ESD wrist strap check before handling boards and documented the action.",
+      "category": "observation",
+      "summary": "The operator performed the ESD wrist strap check as required.",
+      "detail": "The operator performed the ESD wrist strap check before handling boards and documented the action, which aligns with SOP-014_revC_s2_p0 [SOP-014_revC_s2_p0].",
+      "cited_chunk_ids": [
+        "SOP-014_revC_s2_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Training records for Line 2 are up to date and properly filed.",
+      "category": "observation",
+      "summary": "The training records for Line 2 are up to date and properly filed.",
+      "detail": "This observation aligns with the SOP requirements for retention and availability of training records [SOP-031_revA_s3_p0]. There is no indication that the records are not up to date or not properly filed.",
+      "cited_chunk_ids": [
+        "SOP-031_revA_s3_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-022_revB_s2_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 2,
+    "possible_non_conformance": 0
+  }
+}

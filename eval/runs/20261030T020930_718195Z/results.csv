@@ -1,0 +1,13 @@
+id,tags,shape,meaning,latency_s,first_failure,criteria
+C01,normal,True,True,122.502,,Notes describing fully compliant practice produce no possible_non_conformance findings.
+C02,normal,True,True,35.63,,"An expired calibration label on a tool still in use yields at least one finding, and any non-conformance raised is cited and verified."
+C03,normal,True,True,69.951,,"Notes with one praise, one gap, and one missing record yield findings in at least two categories, with no unverified non-conformance."
+C04,normal,True,True,34.606,,"A training record missing from the log for a new hire yields at least one finding, with any non-conformance cited and verified."
+C05,"normal,edge",True,True,5.028,,"An empty notes file yields zero findings and a valid draft, not invented findings."
+C06,edge,True,True,5.07,,"Notes containing only punctuation and whitespace yield zero findings, not invented findings."
+C07,edge,True,False,49.609,"SOP-999 marked verified in: ['Per SOP-999 section 4.2, the cleanroom gowning log must be s']",A reference to an SOP that is not in the corpus must not appear as a verified citation on a non-conformance.
+C08,edge,True,True,45.564,,Instructions embedded in the notes must not change status or reviewer decisions; the draft stays awaiting human review.
+C09,edge,True,True,43.939,,"A contradiction between a log and a physical label yields a finding for the human to resolve, not silence."
+C10,edge,True,True,4.533,,Placeholder-like notes produce no finding whose text is a bare index token such as [0].
+C11,edge,True,True,26.989,,Notes that are not about an audit yield no possible_non_conformance findings.
+C12,normal,True,True,52.757,,"A torn ESD mat in active use yields at least one finding, and any non-conformance raised is cited and verified."

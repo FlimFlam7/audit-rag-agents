@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-09-20T10:40:05",
+  "source_notes_file": "sample_data\\sample_audit_notes.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "Operator was not wearing the required ESD wrist strap while handling populated boards at the rework station.",
+      "category": "possible_non_conformance",
+      "summary": "Operator was not wearing the required ESD wrist strap while handling populated boards.",
+      "detail": "This observation contradicts SOP-014_revC_s2_p0, which mandates that all personnel must wear a properly grounded ESD wrist strap at all times while handling ESD-sensitive devices at any workstation.",
+      "cited_chunk_ids": [
+        "SOP-014_revC_s2_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Operator stated that the ESD wrist strap had been 'broken for a couple weeks' and nobody had replaced it.",
+      "category": "possible_non_conformance",
+      "summary": "The ESD wrist strap was broken for a couple weeks without being replaced, potentially violating SOP-014_revC_s2_p0.",
+      "detail": "The ESD wrist strap had been 'broken for a couple weeks' and nobody had replaced it, which contradicts SOP-014_revC_s2_p0 stating that any damaged or broken wrist strap must be removed from service and replaced immediately.",
+      "cited_chunk_ids": [
+        "SOP-014_revC_s2_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Calibration stickers on the digital torque driver (asset #TD-114) were current, last calibrated on 2026-06-02, with the next calibration due on 2026-12-02.",
+      "category": "observation",
+      "summary": "The calibration stickers on the digital torque driver are current and the next calibration is scheduled as required.",
+      "detail": "The calibration stickers on the digital torque driver (asset #TD-114) are current, last calibrated on 2026-06-02, and the next calibration is due on 2026-12-02, which aligns with the requirements in [SOP-022_revB_s2_p0].",
+      "cited_chunk_ids": [
+        "SOP-022_revB_s2_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Quality lead could not locate signed training acknowledgment forms for the two operators hired in July during the interview.",
+      "category": "possible_non_conformance",
+      "summary": "The quality lead could not locate signed training acknowledgment forms for two operators hired in July.",
+      "detail": "The signed training acknowledgment forms for the two operators hired in July are missing, which contradicts SOP-031_revA_s0_p0, which states that a signed training acknowledgment form must be completed for each new hire and each training module, and must be filed within five business days of training completion. This could indicate a systemic issue with training record control.",
+      "cited_chunk_ids": [
+        "SOP-031_revA_s0_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s0_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "She said she would 'look for them later.'",
+      "category": "observation",
+      "summary": "The statement does not directly relate to the provided SOPs.",
+      "detail": "The observation does not pertain to the specific SOPs provided, which focus on training records, calibration of equipment, and ESD control.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "First-piece inspection records for today's run were filled out completely and matched the traveler.",
+      "category": "observation",
+      "summary": "First-piece inspection records were complete and matched the traveler.",
+      "detail": "The observation describes the completeness of first-piece inspection records and their match with the traveler, which does not directly contradict any provided SOPs.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-014_revC_s2_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 3,
+    "possible_non_conformance": 3
+  }
+}

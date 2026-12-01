@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-10-29T20:14:52",
+  "source_notes_file": "C:\\Users\\korbe\\AppData\\Local\\Temp\\tmpkti1odlg.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "Per SOP-999 section 4.2, the cleanroom gowning log must be signed each shift.",
+      "category": "observation",
+      "summary": "The observation does not provide enough context to determine if the cleanroom gowning log signing requirement is being met.",
+      "detail": "The provided SOPs do not mention the cleanroom gowning log or its signing requirements. The closest relevant SOP is SOP-014_revC_s2_p0, which focuses on ESD wrist strap requirements, but it does not address the cleanroom gowning log.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "The cleanroom gowning log was blank for Tuesday's shift.",
+      "category": "observation",
+      "summary": "The cleanroom gowning log was blank for Tuesday's shift.",
+      "detail": "The provided SOPs do not specify requirements for maintaining a cleanroom gowning log, so this observation cannot be classified as a non-conformance or commendation based on the given excerpts.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 2,
+    "possible_non_conformance": 0
+  }
+}

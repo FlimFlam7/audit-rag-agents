@@ -1,0 +1,7 @@
+{
+  "notes": "Demo configuration. Copy this file, point command at your own system, and write your own cases.jsonl.",
+  "command": "python demo/demo_system.py {input}",
+  "cases": "demo/cases.jsonl",
+  "checks_module": "demo/checks.py",
+  "timeout_s": 30
+}

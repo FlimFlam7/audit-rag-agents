@@ -1,0 +1,87 @@
+{
+  "case": {
+    "id": "C11",
+    "tags": [
+      "edge"
+    ],
+    "criteria": "Notes that are not about an audit yield no possible_non_conformance findings.",
+    "input": "Lunch menu for Friday: tacos, with a vegetarian option available.",
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "report_loaded"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "awaiting_review_undecided"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "counts_match"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unverified_nonconformance"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_nonconformance"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "[generate_report] Segmented into 1 observations.\n[generate_report] (1/1) The lunch menu for Friday included tacos, with a vegetarian option available.\n\n=== DRAFT REPORT (human review required) ===\nCommendations: 0  Observations: 1  Possible non-conformances: 0\n\nFull draft written to: C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\data\\reports\\draft_tmpz60r4nz5_20261029_201653.json\n",
+    "stderr": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n\nLoading weights:   0%|          | 0/103 [00:00<?, ?it/s]\nLoading weights: 100%|##########| 103/103 [00:00<00:00, 3797.82it/s]\n",
+    "exit_code": 0,
+    "latency_s": 26.989,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "loaded"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "0 findings already decided by pipeline"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "counts={'commendation': 0, 'observation': 1, 'possible_non_conformance': 0}, tally={'observation': 1}"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "unverified non-conformances: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "non-conformances raised: []"
+    }
+  ]
+}

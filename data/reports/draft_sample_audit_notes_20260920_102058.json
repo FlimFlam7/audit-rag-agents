@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-09-20T10:20:58",
+  "source_notes_file": "sample_data\\sample_audit_notes.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "[0]",
+      "category": "observation",
+      "summary": "The observation does not provide enough context to determine if there is a non-conformance.",
+      "detail": "The observation [0] does not provide any specific details or context to evaluate against the SOPs provided.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [
+        "HALLUCINATED CITATION: model cited ['0'] which were not among the chunks retrieved for this observation."
+      ],
+      "citations_verified": false,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "[0]",
+      "category": "observation",
+      "summary": "The observation does not provide enough context to determine if there is a non-conformance.",
+      "detail": "The provided excerpts do not contain any specific requirements related to the observation, and the excerpts are about calibration, ESD control, and training records.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "[0]",
+      "category": "observation",
+      "summary": "The observation does not provide enough context to determine if there is a non-conformance.",
+      "detail": "The provided excerpts do not contain any specific requirements related to the observation, and the excerpts are about calibration, ESD control, and training records.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "[0]",
+      "category": "observation",
+      "summary": "The observation does not provide enough context to determine if there is a non-conformance.",
+      "detail": "The provided excerpts do not contain any specific requirements related to the observation, and the excerpts are about calibration, ESD control, and training records.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 4,
+    "possible_non_conformance": 0
+  }
+}

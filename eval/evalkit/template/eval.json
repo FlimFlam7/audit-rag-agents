@@ -1,0 +1,7 @@
+{
+  "notes": "Point command at your own system. {input} is replaced by each case's input string, {input_file} by a temporary file holding it. Paths are relative to this file.",
+  "command": "python ../your_system.py {input}",
+  "cases": "cases.jsonl",
+  "checks_module": "checks.py",
+  "timeout_s": 120
+}

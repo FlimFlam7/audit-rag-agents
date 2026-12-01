@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-10-29T20:42:25",
+  "source_notes_file": "C:\\Users\\korbe\\AppData\\Local\\Temp\\tmpsqotahgj.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "Auditor notes were not clear or specific.",
+      "category": "observation",
+      "summary": "Auditor notes were not clear or specific.",
+      "detail": "The provided SOPs do not specify the format or content of auditor notes, only the retention and availability of training records [SOP-031_revA_s3_p0]. The lack of clarity in auditor notes is not directly addressed by the SOPs.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Please provide more detailed observations.",
+      "category": "observation",
+      "summary": "The observation request is noted but does not provide specific details or context.",
+      "detail": "The provided SOPs do not contain explicit instructions on how to provide detailed observations. The excerpts focus on calibration procedures, ESD control, training records, and equipment labeling, but do not address the specific requirement for detailed observations.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s0_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-022_revB_s2_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Revisit the audit notes for accuracy.",
+      "category": "observation",
+      "summary": "The observation to revisit audit notes for accuracy is noted but does not indicate a specific non-conformance.",
+      "detail": "The provided SOPs do not contain explicit requirements for revisiting audit notes for accuracy. The focus of the SOPs is on training records, wrist strap requirements, calibration of measurement equipment, and labeling of calibrated equipment.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-022_revB_s2_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 3,
+    "possible_non_conformance": 0
+  }
+}

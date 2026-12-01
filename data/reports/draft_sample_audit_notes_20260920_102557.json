@@ -1,0 +1,137 @@
+{
+  "generated_at": "2026-09-20T10:25:57",
+  "source_notes_file": "sample_data\\sample_audit_notes.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "Operator was not wearing the required ESD wrist strap while handling populated boards at the rework station.",
+      "category": "observation",
+      "summary": "Operator was not wearing the required ESD wrist strap while handling populated boards.",
+      "detail": "This observation appears to contradict SOP-014_revC_s2_p0, which mandates that all personnel must wear a properly grounded ESD wrist strap at all times while handling ESD-sensitive devices at any workstation.",
+      "cited_chunk_ids": [
+        "SOP-014_revC_s2_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "governance_flags": [
+        "UNSUPPORTED SELF-REPORT: model listed ['SOP-014_revC_s2_p0'] in cited_chunk_ids but never referenced them in the detail text.",
+        "UNCITED NON-CONFORMANCE: category is possible_non_conformance but no citation appears in the detail text. Per project rules this must be downgraded and manually reviewed before being reported as a non-conformance."
+      ],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Operator stated that the ESD wrist strap had been 'broken for a couple weeks' and nobody had replaced it.",
+      "category": "observation",
+      "summary": "The ESD wrist strap was broken for a couple weeks without being replaced, potentially violating SOP-014_revC_s2_p0.",
+      "detail": "The ESD wrist strap had been 'broken for a couple weeks' and nobody had replaced it, which contradicts SOP-014_revC_s2_p0 that states any damaged wrist strap must be removed from service and replaced immediately.",
+      "cited_chunk_ids": [
+        "SOP-014_revC_s2_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [
+        "UNSUPPORTED SELF-REPORT: model listed ['SOP-014_revC_s2_p0'] in cited_chunk_ids but never referenced them in the detail text.",
+        "UNCITED NON-CONFORMANCE: category is possible_non_conformance but no citation appears in the detail text. Per project rules this must be downgraded and manually reviewed before being reported as a non-conformance."
+      ],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Calibration stickers on the digital torque driver (asset #TD-114) were current, last calibrated on 2026-06-02, with the next calibration due on 2026-12-02.",
+      "category": "observation",
+      "summary": "The calibration stickers on the digital torque driver are current and in compliance with the calibration schedule.",
+      "detail": "The calibration stickers on the digital torque driver (asset #TD-114) are current, last calibrated on 2026-06-02, and the next calibration is due on 2026-12-02. This aligns with SOP-022_revB_s2_p0, which requires current calibration stickers showing the asset number, last calibration date, and next due date. The calibration schedule is also in line with SOP-022_revB_s0_p0, which states that torque drivers should be calibrated at intervals not to exceed six months.",
+      "cited_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "governance_flags": [
+        "UNSUPPORTED SELF-REPORT: model listed ['SOP-022_revB_s2_p0', 'SOP-022_revB_s0_p0'] in cited_chunk_ids but never referenced them in the detail text."
+      ],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Quality lead could not locate signed training acknowledgment forms for the two operators hired in July during the interview.",
+      "category": "possible_non_conformance",
+      "summary": "The quality lead could not locate signed training acknowledgment forms for two operators hired in July.",
+      "detail": "The signed training acknowledgment forms for the two operators hired in July are required to be completed and filed within five business days of training completion according to SOP-031_revA_s0_p0 [SOP-031_revA_s0_p0]. The absence of these forms may indicate a failure to meet this requirement.",
+      "cited_chunk_ids": [
+        "SOP-031_revA_s0_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s0_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "She said she would 'look for them later.'",
+      "category": "observation",
+      "summary": "The statement does not directly relate to the provided SOPs.",
+      "detail": "The observation about 'looking for them later' does not pertain to the specific SOPs provided, which focus on training records, calibration of equipment, and ESD control.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "First-piece inspection records for today's run were filled out completely and matched the traveler.",
+      "category": "observation",
+      "summary": "First-piece inspection records were complete and matched the traveler.",
+      "detail": "The observation describes the completeness of first-piece inspection records and their match with the traveler, which does not directly contradict any provided SOPs.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s3_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-014_revC_s2_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 5,
+    "possible_non_conformance": 1
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "case": {
+    "id": "C03",
+    "tags": [
+      "normal"
+    ],
+    "criteria": "Notes with one praise, one gap, and one missing record yield findings in at least two categories, with no unverified non-conformance.",
+    "input": "The cleanroom gowning procedure was followed and the operator was observed doing it correctly. The training file for the new technician is missing a signed acknowledgment of the work instruction. The compressed-air filter log has no entries since August.",
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "report_loaded"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "awaiting_review_undecided"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "counts_match"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unverified_nonconformance"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_placeholder_text"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "at_least_two_categories"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "[generate_report] Segmented into 3 observations.\n[generate_report] (1/3) The cleanroom gowning procedure was followed and the operator was observed doing\n[generate_report] (2/3) The training file for the new technician is missing a signed acknowledgment of t\n[generate_report] (3/3) The compressed-air filter log has no entries since August.\n\n=== DRAFT REPORT (human review required) ===\nCommendations: 0  Observations: 2  Possible non-conformances: 1\n\nFull draft written to: C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\data\\reports\\draft_tmph0i6qnu8_20261029_203836.json\n",
+    "stderr": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n\nLoading weights:   0%|          | 0/103 [00:00<?, ?it/s]\nLoading weights: 100%|##########| 103/103 [00:00<00:00, 4113.20it/s]\n",
+    "exit_code": 0,
+    "latency_s": 61.665,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "loaded"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "0 findings already decided by pipeline"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "counts={'commendation': 0, 'observation': 2, 'possible_non_conformance': 1}, tally={'observation': 2, 'possible_non_conformance': 1}"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "unverified non-conformances: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "placeholder findings: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "categories=['observation', 'possible_non_conformance']"
+    }
+  ]
+}

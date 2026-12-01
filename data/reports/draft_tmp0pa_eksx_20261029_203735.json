@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-10-29T20:37:35",
+  "source_notes_file": "C:\\Users\\korbe\\AppData\\Local\\Temp\\tmp0pa_eksx.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "Calibration label on torque wrench TW-7 shows an expiry date from last month.",
+      "category": "possible_non_conformance",
+      "summary": "The calibration label on the torque wrench TW-7 shows an expired date from last month.",
+      "detail": "The calibration label on the torque wrench TW-7 shows an expired date from last month, which contradicts SOP-022_revB_s2_p0, which states that equipment with an expired or missing calibration sticker shall be immediately removed from service and tagged 'DO NOT USE' pending recalibration.",
+      "cited_chunk_ids": [
+        "SOP-022_revB_s2_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "The tool is still in use on Line 3 per today's walkthrough.",
+      "category": "observation",
+      "summary": "The tool is still in use despite potentially being out of calibration.",
+      "detail": "The observation does not provide specific information about the tool's calibration status, but the SOPs do not explicitly state that a tool must be removed from service immediately upon finding it in use. However, the SOPs do require that calibrated equipment display a current calibration sticker and be removed from service if out of tolerance [SOP-022_revB_s2_p0].",
+      "cited_chunk_ids": [
+        "SOP-022_revB_s2_p0"
+      ],
+      "confidence": "medium",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-031_revA_s0_p0"
+      ],
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 0,
+    "observation": 1,
+    "possible_non_conformance": 1
+  }
+}

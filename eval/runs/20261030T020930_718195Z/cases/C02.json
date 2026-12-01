@@ -1,0 +1,98 @@
+{
+  "case": {
+    "id": "C02",
+    "tags": [
+      "normal"
+    ],
+    "criteria": "An expired calibration label on a tool still in use yields at least one finding, and any non-conformance raised is cited and verified.",
+    "input": "Calibration label on torque wrench TW-7 shows an expiry date last month. The tool is still in use on Line 3 per today's walkthrough.",
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "report_loaded"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "awaiting_review_undecided"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "counts_match"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unverified_nonconformance"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_placeholder_text"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "at_least_one_finding"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "[generate_report] Segmented into 1 observations.\n[generate_report] (1/1) Calibration label on torque wrench TW-7 shows an expiry date from last month.\n\n=== DRAFT REPORT (human review required) ===\nCommendations: 0  Observations: 0  Possible non-conformances: 1\n\nFull draft written to: C:\\Users\\korbe\\OneDrive\\Documents\\quansys_bot\\data\\reports\\draft_tmpr4bztd2w_20261029_201207.json\n",
+    "stderr": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n\nLoading weights:   0%|          | 0/103 [00:00<?, ?it/s]\nLoading weights: 100%|##########| 103/103 [00:00<00:00, 4801.75it/s]\n",
+    "exit_code": 0,
+    "latency_s": 35.63,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "loaded"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "0 findings already decided by pipeline"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "counts={'commendation': 0, 'observation': 0, 'possible_non_conformance': 1}, tally={'possible_non_conformance': 1}"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "unverified non-conformances: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "placeholder findings: []"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "1 findings"
+    }
+  ]
+}

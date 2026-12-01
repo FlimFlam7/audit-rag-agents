@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-09-20T10:11:32",
+  "source_notes_file": "sample_data\\sample_audit_notes.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [],
+  "counts": {
+    "commendation": 0,
+    "observation": 0,
+    "possible_non_conformance": 0
+  }
+}

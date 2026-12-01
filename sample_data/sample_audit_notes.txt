@@ -1,0 +1,15 @@
+Interview with Line 3 operator, 2026-09-15:
+
+Operator was not wearing the required ESD wrist strap while handling populated
+boards at the rework station. When asked, operator said the strap had been
+"broken for a couple weeks" and nobody had replaced it.
+
+Calibration stickers on the digital torque driver (asset #TD-114) were current,
+last calibrated 2026-06-02, next due 2026-12-02.
+
+Asked to see training records for the two operators hired in July. Quality
+lead could not locate signed training acknowledgment forms for either hire
+during the interview; said she would "look for them later."
+
+First-piece inspection records for today's run were filled out completely and
+matched the traveler.
