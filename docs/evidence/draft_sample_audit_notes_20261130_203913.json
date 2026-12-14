@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-11-30T20:39:13",
+  "source_notes_file": "sample_data\\sample_audit_notes.txt",
+  "status": "AWAITING_HUMAN_REVIEW",
+  "findings": [
+    {
+      "observation_text": "The Line 3 operator was not wearing the required ESD wrist strap while handling populated boards at the rework station and stated the strap had been broken for a couple of weeks with no replacement provided.",
+      "category": "possible_non_conformance",
+      "summary": "Operator handled populated ESD-sensitive boards for approximately two weeks without a functioning wrist strap, directly violating the mandatory wear-and-replacement requirements of SOP-014 rev C.",
+      "detail": "SOP-014 rev C explicitly states that 'All personnel MUST wear a properly grounded ESD wrist strap at all times while handling ESD-sensitive devices at any workstation' [SOP-014_revC_s2_p0]. It further mandates that 'Any wrist strap found to be damaged, broken, or failing continuity test must be removed from service and replaced immediately -- ESD-sensitive work must not continue until a functioning strap is in place' [SOP-014_revC_s2_p0]. The observation describes an operator handling populated boards (which falls within scope per the applicability clause covering 'populated printed circuit boards' [SOP-014_revC_s0_p0]) for a couple of weeks with a broken strap and no replacement provided. The SOP itself prescribes the consequence: 'Any instance of an operator handling ESD-sensitive devices without a functioning wrist strap shall be documented as a potential non-conformance and escalated to the Quality department' [SOP-014_revC_s2_p0]. The sustained duration (two weeks) and absence of a replacement indicate a systemic failure in the replacement/immediate-replacement requirement rather than a momentary lapse.",
+      "cited_chunk_ids": [
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "verifier_verdict": "supported",
+      "verifier_reason": "All four quoted passages are verbatim in the cited SOP-014 excerpts, the applicability clause covers populated boards, and the SOP itself prescribes documenting such an instance as a 'potential non-conformance,' which the finding correctly adopts as its category. No internal contradictions exist in the observation.",
+      "verifier_recommended_category": "possible_non_conformance",
+      "verify_rounds": 1,
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Calibration stickers on the digital torque driver (asset #TD-114) were current, with a last calibration date of 2026-06-02 and a next-due date of 2026-12-02.",
+      "category": "commendation",
+      "summary": "The digital torque driver TD-114 meets all calibration labeling and interval requirements defined in SOP-022.",
+      "detail": "The calibration sticker on asset #TD-114 displays the asset number, last calibration date (2026-06-02), and next due date (2026-12-02), satisfying the labeling requirement in [SOP-022_revB_s2_p0] that each calibrated piece of equipment must show the asset number, last calibration date, and next due date. The six-month interval between the last calibration date and the next due date is compliant with the requirement in [SOP-022_revB_s0_p0] that all torque drivers shall be calibrated at intervals not to exceed six (6) months. The sticker is noted as current, indicating the equipment is not expired and does not require removal from service per [SOP-022_revB_s2_p0].",
+      "cited_chunk_ids": [
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-022_revB_s0_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-031_revA_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-014_revC_s0_p0"
+      ],
+      "verifier_verdict": "supported",
+      "verifier_reason": "Both cited SOP excerpts accurately state what the finding claims: SOP-022_revB_s2_p0 requires the sticker to show asset number, last calibration date, and next due date, and SOP-022_revB_s0_p0 mandates calibration intervals not exceeding six months. The observation (dates 2026-06-02 to 2026-12-02, exactly six months, sticker noted as current) is fully consistent with both requirements, and no inte",
+      "verifier_recommended_category": "commendation",
+      "verify_rounds": 1,
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "Signed training acknowledgment forms for the two operators hired in July could not be located during the interview, and the quality lead indicated she would search for them at a later time.",
+      "category": "observation",
+      "summary": "Two July-hire operators' signed training acknowledgment forms could not be produced during the audit, which the SOP prescribes should be documented as an observation pending follow-up.",
+      "detail": "SOP-031 requires that a signed training acknowledgment form (Form TM-102) be completed for each new hire and each training module and filed within five business days of training completion [SOP-031_revA_s0_p0]. The retention and availability section explicitly states that 'inability to produce a training record during an audit shall be documented as an observation pending follow-up,' and that only 'repeated inability to produce records for multiple employees may indicate a systemic non-conformance in training record control' [SOP-031_revA_s3_p0]. Because the SOP itself prescribes the 'observation pending follow-up' classification for this scenario, and the quality lead committed to a follow-up search, this is appropriately an observation rather than a confirmed non-conformance. The 'may indicate' language for multiple employees does not mandate an automatic non-conformance finding. No other retrieved excerpts (SOP-014, SOP-022) are relevant to training record availability.",
+      "cited_chunk_ids": [
+        "SOP-031_revA_s0_p0",
+        "SOP-031_revA_s3_p0"
+      ],
+      "confidence": "high",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s0_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s2_p0",
+        "SOP-022_revB_s0_p0"
+      ],
+      "verifier_verdict": "supported",
+      "verifier_reason": "SOP-031_revA_s3_p0 explicitly states that inability to produce a training record during an audit 'shall be documented as an observation pending follow-up,' and the finding correctly applies that prescribed classification; the 'may indicate' language for repeated inability is not a mandatory non-conformance trigger, so the observation category is well-supported.",
+      "verifier_recommended_category": "observation",
+      "verify_rounds": 1,
+      "governance_flags": [],
+      "citations_verified": true,
+      "reviewer_decision": null
+    },
+    {
+      "observation_text": "First-piece inspection records for the day's production run were completed in full and matched the corresponding traveler document.",
+      "category": "observation",
+      "summary": "The auditor noted that first-piece inspection records were completed in full and matched the corresponding traveler document, but none of the provided SOP excerpts address first-piece inspection or traveler document requirements.",
+      "detail": "The observation is a positive finding regarding first-piece inspection record completeness and alignment with the traveler document. However, none of the retrieved excerpts (SOP-031 training records, SOP-022 calibration, SOP-014 ESD wrist straps) contain language defining first-piece inspection requirements, traveler document cross-referencing, or production-run inspection record criteria. Without a relevant SOP excerpt specifying what first-piece inspection records must contain or how they must relate to traveler documents, this finding cannot be validated as a commendation against a specific company requirement, nor can it be classified as a non-conformance.",
+      "cited_chunk_ids": [],
+      "confidence": "low",
+      "retrieved_chunk_ids": [
+        "SOP-031_revA_s0_p0",
+        "SOP-031_revA_s3_p0",
+        "SOP-022_revB_s0_p0",
+        "SOP-014_revC_s2_p0",
+        "SOP-022_revB_s2_p0"
+      ],
+      "verifier_verdict": "needs_more_evidence",
+      "verifier_reason": "None of the provided SOP excerpts (training records, calibration, ESD wrist straps) contain any language regarding first-piece inspection, traveler documents, or production-run inspection record requirements, so the positive observation cannot be validated against a specific company requirement or properly classified as a commendation versus a neutral observation.",
+      "verifier_recommended_category": "observation",
+      "verify_rounds": 1,
+      "governance_flags": [
+        "VERIFIER NEEDS_MORE_EVIDENCE: None of the provided SOP excerpts (training records, calibration, ESD wrist straps) contain any language regarding first-piece inspection, traveler documents, or production-run inspection record requirements, so the positive observation cannot be validated against a specific company requirement or properly classified as a commendation versus a neutral observation."
+      ],
+      "citations_verified": false,
+      "reviewer_decision": null
+    }
+  ],
+  "counts": {
+    "commendation": 1,
+    "observation": 2,
+    "possible_non_conformance": 1
+  }
+}

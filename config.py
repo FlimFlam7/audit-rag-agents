@@ -12,8 +12,9 @@ SOP_SOURCE_DIR = PROJECT_ROOT / "sample_data" / "sops"      # put your 300 SOPs/
 CHROMA_DB_DIR = PROJECT_ROOT / "data" / "chroma_db"          # persistent vector store
 BM25_INDEX_PATH = PROJECT_ROOT / "data" / "bm25_index.pkl"   # keyword index
 REPORTS_DIR = PROJECT_ROOT / "data" / "reports"
+MANIFEST_PATH = PROJECT_ROOT / "data" / "corpus_manifest.json"  # SHA-256 of every SOP at ingest time
 
-for _p in (CHROMA_DB_DIR, REPORTS_DIR):
+for _p in (CHROMA_DB_DIR, REPORTS_DIR, MANIFEST_PATH.parent):
     _p.mkdir(parents=True, exist_ok=True)
 
 # ---------------------------------------------------------------------------
@@ -101,11 +102,14 @@ MIN_FUSED_SCORE = 0.0
 VERIFIER_MODEL = GENERATION_MODEL    # same weights, separate prompt/role (see README)
 MAX_VERIFY_ROUNDS = 2                # generate+verify attempts per observation
 FOLLOW_UP_TOP_K = 3                  # chunks fetched for a verifier follow-up query
+VERIFIER_REASON_MAX_CHARS = 1000
+MIN_NOTES_OVERLAP = 0.5              # share of an observation's words that must appear in the notes
 MAX_CONTEXT_CHUNKS = 7               # cap on chunks shown to the generator after a re-retrieve
 
 # ---------------------------------------------------------------------------
 # LLM client reliability
 # ---------------------------------------------------------------------------
+MAX_CONSECUTIVE_LLM_FAILURES = 3     # then remaining observations are degraded immediately
 LLM_MAX_RETRIES = 2                  # retries on connection errors / timeouts / 5xx
 # Ollama's default context window is small and truncates silently. Set it
 # explicitly; confirm it fits your 4GB VRAM (KV cache grows with this value).

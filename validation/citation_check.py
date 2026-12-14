@@ -30,6 +30,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))
+from config import MIN_NOTES_OVERLAP
 from inference.generate_report import Finding
 
 BRACKETED_CITATION_RE = re.compile(r"\[([A-Za-z0-9_\-]+)\]")
@@ -101,6 +102,17 @@ def validate_finding(finding: Finding) -> ValidatedFinding:
         flags.append(
             "HIGH CONFIDENCE, NO CITATION: finding asserts a position on the SOPs "
             "without citing any retrieved chunk."
+        )
+
+    if finding.excerpt_warnings:
+        flags.append(
+            "POSSIBLE INSTRUCTION IN SOP EXCERPT: " + "; ".join(finding.excerpt_warnings)
+            + ". Check the source document for tampering before relying on this finding."
+        )
+    if finding.notes_overlap < MIN_NOTES_OVERLAP:
+        flags.append(
+            f"OBSERVATION NOT GROUNDED IN NOTES: only {finding.notes_overlap:.0%} of its words "
+            f"appear in the auditor's notes; the segmenter may have paraphrased or invented it."
         )
 
     # Verifier agent output (see inference/verifier.py).

@@ -28,6 +28,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))
+from config import VERIFIER_REASON_MAX_CHARS
 from inference.llm_client import verifier_client
 
 VERDICTS = {"supported", "unsupported", "needs_more_evidence"}
@@ -87,7 +88,7 @@ def parse_verdict(raw: str) -> Verdict:
     follow_up = d.get("follow_up_query")
     return Verdict(
         verdict=verdict,
-        reason=str(d.get("reason", ""))[:400],
+        reason=str(d.get("reason", ""))[:VERIFIER_REASON_MAX_CHARS],
         follow_up_query=follow_up.strip()[:200] if isinstance(follow_up, str) else "",
         recommended_category=rec if rec in CATEGORIES else "",
     )

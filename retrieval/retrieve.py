@@ -18,6 +18,7 @@ from config import (
 )
 from ingest.build_index import get_chroma_collection
 from retrieval.schema import RetrievedChunk  # re-exported for existing imports
+from retrieval.textutil import tokenize, revision_key, TOKENIZER_VERSION
 
 RRF_K = 60  # standard reciprocal-rank-fusion constant
 
@@ -47,20 +48,17 @@ def _corpus_latest_revisions() -> dict:
 
 
 def _latest_revisions(metadatas: list[dict]) -> dict:
-    """doc_id -> revision string judged 'latest'.
-    NOTE: this is a placeholder that takes the lexicographically max revision
-    string per doc_id, which works for numeric revisions (1, 2, 3) but NOT
-    reliably for letter revisions (A, B, ... AA) or date-based schemes. For a
-    real QMS deployment, replace this with a lookup against your actual
-    document control system / revision log rather than inferring it from
-    whatever happens to be in the corpus.
+    """doc_id -> revision string judged 'latest', using revision_key ordering
+    (numeric 2 < 10; letters A < Z < AA). Date-based schemes are still not
+    understood. For a real QMS deployment, replace this with a lookup against
+    your document control system rather than inferring it from the corpus.
     """
     latest = {}
     for m in metadatas:
         doc_id, rev = m["doc_id"], m["revision"]
         if rev == "UNKNOWN":
             continue
-        if doc_id not in latest or rev > latest[doc_id]:
+        if doc_id not in latest or revision_key(rev) > revision_key(latest[doc_id]):
             latest[doc_id] = rev
     return latest
 
@@ -81,7 +79,9 @@ def _keyword_search(query: str, k: int):
     idx = _load_bm25()
     if idx is None:
         return []
-    scores = idx["bm25"].get_scores(query.lower().split())
+    # Indexes built before tokenizer v2 used plain .split(); match what they used.
+    tokens = tokenize(query) if idx.get("tokenizer") == TOKENIZER_VERSION else query.lower().split()
+    scores = idx["bm25"].get_scores(tokens)
     ranked = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)[:k]
     hits = []
     for rank, i in enumerate(ranked):

@@ -23,6 +23,8 @@ sys.path.append(str(Path(__file__).resolve().parents[1]))
 from config import CHROMA_DB_DIR, BM25_INDEX_PATH, EMBEDDING_MODEL, SOP_SOURCE_DIR
 from ingest.parse_documents import parse_directory
 from ingest.chunk import chunk_documents, Chunk
+from ingest.manifest import write_manifest
+from retrieval.textutil import tokenize, TOKENIZER_VERSION
 
 COLLECTION_NAME = "audit_sops"
 
@@ -80,16 +82,19 @@ def build_index(source_dir: Path = SOP_SOURCE_DIR, reset: bool = True) -> int:
         )
 
     _build_bm25_index(chunks)
+    n_files = write_manifest(source_dir)
+    print(f"[build_index] Wrote integrity manifest for {n_files} source files.")
     print(f"[build_index] Indexed {len(chunks)} chunks into '{COLLECTION_NAME}' "
           f"and rebuilt the BM25 keyword index.")
     return len(chunks)
 
 
 def _build_bm25_index(chunks: list[Chunk]):
-    tokenized = [c.text.lower().split() for c in chunks]
+    tokenized = [tokenize(c.text) for c in chunks]
     bm25 = BM25Okapi(tokenized)
     with open(BM25_INDEX_PATH, "wb") as f:
         pickle.dump({
+            "tokenizer": TOKENIZER_VERSION,
             "bm25": bm25,
             "chunk_ids": [c.chunk_id for c in chunks],
             "texts": [c.text for c in chunks],
